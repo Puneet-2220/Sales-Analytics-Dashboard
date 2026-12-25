@@ -21,8 +21,13 @@ An interactive business analytics dashboard built with **Python, Pandas, Plotly,
 - **Web App:** Streamlit
 
 ### Run Locally
-```bash
-git clone [https://github.com/Puneet-2220/Sales-Analytics-Dashboard.git](https://github.com/Puneet-2220/Sales-Analytics-Dashboard.git)
-cd Sales-Analytics-Dashboard
-pip install -r requirements.txt
-streamlit run app.py
+- Clone: `git clone https://github.com/Puneet-2220/Sales-Analytics-Dashboard.git`
+- Open folder: `cd Sales-Analytics-Dashboard`
+- Install libraries: `pip install -r requirements.txt`
+- Run app: `streamlit run app.py`
+
+### 👤 Author
+**Puneet Sharma**  
+Final-Year AI & Data Science Student, Rajasthan Technical University  
+- **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
+- **Live App:** [Sales Analytics Dashboard](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)
