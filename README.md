@@ -2,6 +2,8 @@
 
 An interactive business analytics dashboard built with **Python, Pandas, Plotly, and Streamlit** to track revenue, profit margins, regional performance, and category trends.
 
+👉 **[Live Demo](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)**
+
 ### Key Features
 - **KPI Overview:** Displays Total Sales, Total Profit, Profit Margin %, and Total Orders.
 - **Interactive Filters:** Filter dynamically by **Region** and **Category** from the sidebar.
