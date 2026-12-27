@@ -30,4 +30,5 @@ An interactive business analytics dashboard built with **Python, Pandas, Plotly,
 **Puneet Sharma**  
 Final-Year AI & Data Science Student, Rajasthan Technical University  
 - **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
+- **Linkdin:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
 - **Live App:** [Sales Analytics Dashboard](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)
