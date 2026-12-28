@@ -13,8 +13,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 👤 Author
-**Puneet Sharma**  
+## Author
+**Puneet**  
 Final-Year AI & Data Science Student, Rajasthan Technical University  
 - **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
 - **Linkedin:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
