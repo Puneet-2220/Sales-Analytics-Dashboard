@@ -2,7 +2,7 @@
 
 Streamlit dashboard built with Python, Pandas, and Plotly Express to analyze revenue, profit margins, regional performance, and category trends.
 
--**[Live Demo](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)**
+- **[Live Demo](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)**
 
 ## Setup
 
